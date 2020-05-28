@@ -1,8 +1,7 @@
 Zie document: Project 8 Backend 01 Oriëntatie
 
 # Takenlijst
-Gedaan door: 
-Matthijs, Sander, Ivan
+Taken bij Projects ingesteld, en issues er aan gekoppeld
 
 # Actoren en rechten
 Boukiour - Projectleider
