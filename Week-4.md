@@ -22,6 +22,7 @@ Laravel project voorbereiden om te developen.
 application key generated
 database aangemaakt in mysql workbench
 database toegevoegd in .env
+composer install gedraaid
 laravel app getest
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
