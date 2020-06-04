@@ -12,13 +12,20 @@ testen of het werkt
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 niks
 
-# Naam2 
+# Matthijs van Zetten
 **Wat heb je sinds de vorige stand-up gedaan?**
+Issues aangemaakt, Planner board aangemaakt.
 
 **Wat ga je vandaag doen?**
+Laravel project voorbereiden om te developen. 
+.env aangemaakt
+application key generated
+database aangemaakt in mysql workbench
+database toegevoegd in .env
+laravel app getest
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Geen
 
 # Naam3
 **Wat heb je sinds de vorige stand-up gedaan?**
