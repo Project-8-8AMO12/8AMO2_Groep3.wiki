@@ -21,13 +21,15 @@ Misschien een conflict in github omdat Sander ook bezig is in dezelfde map
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 
-## Naam3
+## Sander
 **Wat heb je sinds de vorige stand-up gedaan?**
+ik heb SASS geinstalleerd in het project en een SCSS bestand aangemaakt met wat voorbeeld code zodat de rest het kan gebruiken om te leren
 
 **Wat ga je vandaag doen?**
+Vandaag ga ik de front end template maken voor de website
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Misschien problemen met CSS
 
 # Donderdag
 
