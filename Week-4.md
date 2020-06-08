@@ -31,7 +31,9 @@ Geen
 # Sander
 **Wat heb je sinds de vorige stand-up gedaan?**
 Ik heb samen met de rest issues aangemaakt en heb het project ingericht op mijn machine
+
 **Wat ga je vandaag doen?**
 Ik heb vandaag SASS geinstalleerd op de repo en ook uitgelegd hoe je SASS moet gebruiken en compilen
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 ik verwacht verder geen problemen
