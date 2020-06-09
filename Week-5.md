@@ -13,13 +13,13 @@ Login / Register controller maken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Misschien een conflict in github omdat Sander ook bezig is in dezelfde map
 
-## Naam2 
+## Ivan
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Laravel project ingesteld
 **Wat ga je vandaag doen?**
-
+Vereniging pagina maken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+misschien moeite met laravel zelf door mijn gebrek aan ervaring
 
 ## Sander
 **Wat heb je sinds de vorige stand-up gedaan?**
