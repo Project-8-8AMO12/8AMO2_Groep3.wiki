@@ -4,10 +4,11 @@
 **Wat heb je sinds de vorige stand-up gedaan?**
 Laravel project ingesteld
 
-**Wat ga je vandaag doen?**
-Login / register systeem maken.
-Login / register blade views maken
-Login / Register controller maken
+**Wat ga je vandaag doen?*
+login blade aanmaken
+register blade aanmaken
+account controller aangemaakt
+migrations aangepast.
 
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
