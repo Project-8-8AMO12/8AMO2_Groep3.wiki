@@ -7,14 +7,8 @@ Laravel project ingesteld
 *Wat ga je vandaag doen?*
 login blade aanmaken
 register blade aanmaken
-account controller aangemaakt
-migrations aangepast.
-
-#Dinsdag
-login.blade.php aangemaakt
-register.blade.php aangemaakt
-accountcontroller aangemaakt en login / register function gemaakt een getest
-Code word binnekort reviewed door Sander
+account controller aanmaken
+migrations / user model aanpassen om username + email support te maken
 
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
@@ -42,10 +36,12 @@ Misschien problemen met CSS
 
 # Donderdag
 
-## Naam1
+## Matthijs van Zetten
 **Wat heb je sinds de vorige stand-up gedaan?**
+Login / register views afgemaakt en getest op mobile
 
 **Wat ga je vandaag doen?**
+accountcontroller functionaliteiten (login/register) maken en testen
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
