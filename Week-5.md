@@ -4,11 +4,17 @@
 **Wat heb je sinds de vorige stand-up gedaan?**
 Laravel project ingesteld
 
-**Wat ga je vandaag doen?*
+*Wat ga je vandaag doen?*
 login blade aanmaken
 register blade aanmaken
 account controller aangemaakt
 migrations aangepast.
+
+#Dinsdag
+login.blade.php aangemaakt
+register.blade.php aangemaakt
+accountcontroller aangemaakt en login / register function gemaakt een getest
+Code word binnekort reviewed door Sander
 
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
