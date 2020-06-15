@@ -44,7 +44,7 @@ Login / register views afgemaakt en getest op mobile
 accountcontroller functionaliteiten (login/register) maken en testen
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Verwacht geen problemen.
 
 ## Naam2 
 **Wat heb je sinds de vorige stand-up gedaan?**
