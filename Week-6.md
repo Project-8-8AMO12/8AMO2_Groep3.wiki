@@ -19,13 +19,13 @@ Ik ga vandaag de homepagina maken.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 misschien stylings problemen
 
-## Naam
+## Ivan
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+ben begonnen aan de vereniging pagina
 **Wat ga je vandaag doen?**
-
+verder werken aan die pagina
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+ik ga sander en/of matthijs vragen me te helpen met laravel wanneer ik daar problemen mee heb
 # Donderdag
 
 ## Matthijs
@@ -43,9 +43,10 @@ Geen. Ja als ze een vraag hebben kan ik helpen
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Ivan
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+ben begonnen aan de vereniging pagina
 **Wat ga je vandaag doen?**
-
+verder werken aan die pagina
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+ik ga sander en/of matthijs vragen me te helpen met laravel wanneer ik daar problemen mee heb
