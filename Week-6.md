@@ -9,12 +9,15 @@ Contact pagina maken, en back-end van de contactpagina maken.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Sander
 **Wat heb je sinds de vorige stand-up gedaan?**
+Ik heb de website template gemaakt zodat de rest ook kan beginnen aan de pagina's maken.
 
 **Wat ga je vandaag doen?**
+Ik ga vandaag de homepagina maken.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+misschien stylings problemen
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
