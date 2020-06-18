@@ -25,12 +25,13 @@ Contact pagina maken, en back-end van de contactpagina maken.
 
 # Donderdag
 
-## Naam
+## Matthijs
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Contact pagina styling gemaakt en het form opgesteld
 **Wat ga je vandaag doen?**
-
+Back-end kant van de contact pagina maken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Geen. Ja als ze een vraag hebben kan ik helpen
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
