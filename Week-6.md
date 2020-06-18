@@ -39,12 +39,15 @@ Back-end kant van de contact pagina maken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Geen. Ja als ze een vraag hebben kan ik helpen
 
-## Naam
+## Sander
 **Wat heb je sinds de vorige stand-up gedaan?**
+Ik ben aan de homepagina begonnen
 
 **Wat ga je vandaag doen?**
+Ik ga verder aan de homepagina en ik ga aan het CMS systeem werken
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+nog niet
 
 ## Ivan
 **Wat heb je sinds de vorige stand-up gedaan?**
