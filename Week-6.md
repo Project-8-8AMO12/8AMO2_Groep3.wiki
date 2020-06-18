@@ -22,10 +22,13 @@ misschien stylings problemen
 ## Ivan
 **Wat heb je sinds de vorige stand-up gedaan?**
 ben begonnen aan de vereniging pagina
+
 **Wat ga je vandaag doen?**
 verder werken aan die pagina
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 ik ga sander en/of matthijs vragen me te helpen met laravel wanneer ik daar problemen mee heb
+
 # Donderdag
 
 ## Matthijs
@@ -46,7 +49,9 @@ Geen. Ja als ze een vraag hebben kan ik helpen
 ## Ivan
 **Wat heb je sinds de vorige stand-up gedaan?**
 ben begonnen aan de vereniging pagina
+
 **Wat ga je vandaag doen?**
 verder werken aan die pagina
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 ik ga sander en/of matthijs vragen me te helpen met laravel wanneer ik daar problemen mee heb
