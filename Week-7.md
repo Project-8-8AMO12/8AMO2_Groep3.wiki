@@ -22,7 +22,10 @@ Ik kan misschien Ivan helpen als hij problemen heeft met Laravel of met mijn CMS
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
+de vereniging pagina afgerond
 
 **Wat ga je vandaag doen?**
+beginnen aan een nieuwe pagina
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+eventuele CMS hulp nodig
