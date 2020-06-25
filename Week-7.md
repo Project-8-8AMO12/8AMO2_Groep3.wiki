@@ -8,7 +8,7 @@ Admin / CMS pagina afgemaakt
 Admin / CMS back-end / front-end afgerond en gemerged
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-Verwacht geen shit
+Verwacht geen problemen
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
